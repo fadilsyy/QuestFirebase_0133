@@ -20,11 +20,11 @@ class EntryViewModel(private val repositorySiswa: RepositorySiswa) : ViewModel()
         }
     }
 
-    fun updateUiState(detailsSiswa: DetailSiswa) {
+    fun updateUiState(detailSiswa: DetailSiswa) {
         uiStateSiswa =
             UIStateSiswa(
-                detailsSiswa = detailsSiswa,
-                isEntryValid = validasiInput(detailsSiswa)
+                detailSiswa = detailSiswa,
+                isEntryValid = validasiInput(detailSiswa)
             )
     }
 
